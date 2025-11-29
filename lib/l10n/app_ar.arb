@@ -1,0 +1,81 @@
+{
+  "helloWorld": "اهلا وسهلا بكم",
+  "@helloWorld": {
+   "description": "The conventional newborn programmer greeting"
+  },
+    "collegeName": "جامعـــــــــة بلاد الرافدين",
+      "@collegeName": {
+        "description": "The conventional newborn programmer greeting"
+      },
+      "finalresult":"النهائي",
+      "required":"لا يمكن ترك الحول فارغة",
+      "wrong":"تحذير",
+      "erroremail":"البريد الالكتروني او كلمة المرور غير صحيح",
+      "errorregister":"خطأ في تسجيل الدخول",
+      "account":"حسابات",
+      "marks":"السعي",
+      "studentmarks":"درجات الطالب - السعي",
+      "financialIData":"اقساط دراسية",
+       "yearname":"السنة الدراسية",
+      "suball":"المتبقي الكلي",
+      "discount":"التخفيض الكلي",
+      "pushall":"القسط الدراسي المدفوع",
+      "moneyll":"القسط الدراسي",
+      "logout":"تسجيل الخروج",
+      "studData":"معلوماتك",
+      "nameStud":" اسم الطالب",
+      "deptname":" اسم القسم",
+      "studyType":" الدراسة",
+      "phonnumber":" رقم الهاتف",
+       "email":" البريد الالكتروني",
+       "subject": "اسم المادة",
+        "grad": "الدرجة",
+        "course": "النظام الدراسي",
+      "loginenter": "الدخول الى التطبيق",
+      "loginenter1": "تسجيل الدخول",
+       "colleges": "كليات  الجامعــــــــة",
+        "depts": "اقســــام  الكليات",
+         "depts1": "اقســــام  الكلية",
+      "home":"الرئيسية",
+      "who":"مـــن  نحن",
+        "textwelcome": "الحدباء، التي تأسست عام 1994، تعد من القلاع العلمية الرائدة في العراق:\n• 9 على مستوى الشرق الأوسط من حيث التأسيس\n• 5 على مستوى العراق من حيث التأسيس\n• 1 على مستوى محافظة نينوى من حيث التأسيس\nتفتخر بدورها في بناء جيل من القادة والمفكرين وتعزيز خدمة المجتمع ببرامجها التعليمية والبحثية المتطورة.",
+        "academicBiography": "السيرة الأكاديمية",
+"@academicBiography": {
+  "description": "Label for academic biography section"
+},
+"scholarshipStudents": "طلاب المنحة",
+  "remainingStages": "باقي المراحل",
+  "firstStageStudents": "المرحلة الأولى",
+  "@ScholarshipColleges": {
+    "description": "عنوان للبطاقة الأولى في HomeScreenPage",
+    "type": "text"
+  },
+  "@RemainingStagess": {
+    "description": "عنوان للبطاقة الثانية في HomeScreenPage",
+    "type": "text"
+  },
+  "@FirstStages": {
+    "description": "عنوان للبطاقة الثالثة في HomeScreenPage",
+    "type": "text"
+  },
+  "scholarshipStudents": "طلاب المنح الدراسية",
+  "studentCount": "عدد الطلاب",
+  "totalPaidAmount": "إجمالي المبلغ",
+  "noDataAvailable": "لا توجد بيانات متاحة",
+  "error": "خطأ",
+  "@scholarshipStudents": {
+    "description": "عنوان صفحة طلاب المنح الدراسية"
+  },
+  "@studentCount": {
+    "description": "تسمية عدد الطلاب"
+  },
+  "@totalPaidAmount": {
+    "description": "تسمية إجمالي المبلغ المدفوع"
+  },
+  "@noDataAvailable": {
+    "description": "رسالة عندما لا تكون هناك بيانات"
+  },
+  "@error": {
+    "description": "رسالة خطأ عامة"
+  }
+}

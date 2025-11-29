@@ -1,0 +1,90 @@
+{
+  "helloWorld": "Hello World!",
+  "@helloWorld": {
+    "description": "The conventional newborn programmer greeting"
+  },
+  "collegeName": "Alhadba College",
+  "@collegeName": {
+    "description": "The name of the college"
+  },
+  "loginenter": "Login",
+  "@loginenter": {
+    "description": "The login button text"
+  },
+  "textwelcome": "Welcome Text",
+  "@textwelcome": {
+    "description": "Text for welcoming the user"
+  },
+  "finalresult": "Final Result",
+  "required": "Required",
+  "wrong": "Wrong",
+  "account": "Accounts",
+  "marks": "Marks",
+  "subject": "Subject Name",
+  "@subject": {
+    "description": "The name of the subject"
+  },
+  "erroremail": "Error Email Or Password",
+  "errorregister": "Error During Registration",
+  "studentmarks": "Student Marks",
+  "financialIData": "Financial Data",
+  "yearname": "Year Name",
+  "suball": "Submit All",
+  "discount": "Apply Discount",
+  "pushall": "Push All",
+  "moneyll": "Total Money",
+  "logout": "Logout",
+  "nameStud": "Student Name",
+  "deptname": "Department Name",
+  "studyType": "Study Type",
+  "phonnumber": "Phone Number",
+  "email": "E-mail",
+  "grad": "Grade",
+  "course": "Course",
+  "studData": "Student Information",
+  "loginenter1": "Login",
+  "home":"Home",
+  "colleges": "Colleges",
+  "depts": "",
+  "depts1": "",
+  "who":"About",
+  "academicBiography": "Academic Biography",
+ "@academicBiography": {
+  "description": "Label for academic biography section"
+},
+"scholarshipStudents": "scholarshipStudents",
+  "remainingStages": "remainingStages",
+  "firstStageStudents": "firstStageStudents",
+  "@ScholarshipColleges": {
+    "description": "Title for the first card in HomeScreenPage",
+    "type": "text"
+  },
+  "@RemainingStagess": {
+    "description": "Title for the second card in HomeScreenPage",
+    "type": "text"
+  },
+  "@FirstStages": {
+    "description": "Title for the third card in HomeScreenPage",
+    "type": "text"
+  },
+  "scholarshipStudents": "Scholarship Students",
+  "studentCount": "Student Count",
+  "totalPaidAmount": "Total Paid Amount",
+  "noDataAvailable": "No Data Available",
+  "error": "Error",
+  "@scholarshipStudents": {
+    "description": "Title for the scholarship students page"
+  },
+  "@studentCount": {
+    "description": "Label for the student count"
+  },
+  "@totalPaidAmount": {
+    "description": "Label for the total paid amount"
+  },
+  "@noDataAvailable": {
+    "description": "Message when no data is available"
+  },
+  "@error": {
+    "description": "Generic error message"
+  }
+}
